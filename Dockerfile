@@ -1,4 +1,4 @@
-From lsiobase/alpine:3.22
+FROM lsiobase/alpine:3.22
 
 ENV \
 	TZ=UTC \
@@ -8,6 +8,8 @@ ENV \
 
 # Set up
 RUN \
+    echo "*** Upgrade base image packages ****" && \
+    apk upgrade --no-cache && \
     echo "*** Install required packages ****" && \
     apk add --no-cache \
         inotify-tools \
