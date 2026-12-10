@@ -2,11 +2,11 @@
 
 # Keep the running container's crontabs in sync with /config/crontabs.
 #
-# The universal-cron Docker mod (and the base image) only import
-# /config/crontabs/* into crond once, at container startup.  When those
-# files are rewritten later - e.g. by Puppet regenerating
-# /config/crontabs/root - nothing re-imports them, so scheduling changes
-# are silently ignored until the container is restarted.
+# The base image only imports /config/crontabs/* into crond once, at
+# container startup.  When those files are rewritten later - e.g. by
+# Puppet regenerating /config/crontabs/root - nothing re-imports them,
+# so scheduling changes are silently ignored until the container is
+# restarted.
 #
 # This service watches the directory and re-imports on every change,
 # then nudges crond so the new schedule takes effect immediately.
