@@ -18,7 +18,7 @@ RUN \
         rsnapshot
 
 # Add configuration files
-COPY root /
+COPY --chmod=u=rwX,go=rX root /
 
 VOLUME ["/config", "/backup"]
 
