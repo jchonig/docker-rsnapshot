@@ -1,4 +1,4 @@
-FROM lsiobase/alpine:3.22@sha256:d3b03222aee89bbc4bb2cc59ccf16e2ab96cab098fce783104e110c27817c1eb
+FROM lsiobase/alpine:3.25@sha256:76d42714c745a8f4c6592ca6f714bb82978488f57801219d264ff060b2a137c7
 
 ENV \
 	TZ=UTC \
